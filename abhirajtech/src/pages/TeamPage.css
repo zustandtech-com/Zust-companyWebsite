@@ -1,0 +1,265 @@
+/* TeamPage.css */
+.team-section {
+  padding: 7rem 0 5rem;
+  background: var(--bg-light);
+}
+
+/* Page Heading */
+.page-heading {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.page-heading h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+
+.page-heading p {
+  font-size: 1.2rem;
+  color: var(--text-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.team-grid-detailed {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.team-member-card {
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+}
+
+.team-member-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+}
+
+.member-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+}
+
+.member-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.team-member-card:hover .member-image {
+  transform: scale(1.1);
+}
+
+.member-social {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  padding: 2rem 1rem 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  transform: translateY(100%);
+  transition: transform var(--transition-normal);
+}
+
+.team-member-card:hover .member-social {
+  transform: translateY(0);
+}
+
+.member-social a {
+  width: 40px;
+  height: 40px;
+  background: var(--text-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-size: 1.2rem;
+  transition: all var(--transition-fast);
+}
+
+.member-social a:hover {
+  background: var(--secondary);
+  color: var(--text-white);
+  transform: translateY(-5px);
+}
+
+.member-info {
+  padding: 2rem;
+  text-align: center;
+}
+
+.member-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+}
+
+.member-position {
+  color: var(--secondary);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.member-bio {
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.member-expertise {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.expertise-tag {
+  padding: 0.3rem 1rem;
+  background: rgba(11, 43, 92, 0.1);
+  border-radius: var(--radius-full);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.team-cta {
+  padding: 5rem 0;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--text-white);
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.cta-content .btn-primary {
+  background: var(--text-white);
+  color: var(--primary);
+  font-size: 1.1rem;
+  padding: 1rem 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.cta-content .btn-primary:hover {
+  background: var(--primary-dark);
+  color: var(--text-white);
+  gap: 1rem;
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .page-heading h1 {
+    font-size: 2.5rem;
+  }
+  
+  .page-heading p {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 968px) {
+  .team-grid-detailed {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-section {
+    padding: 5rem 0 3rem;
+  }
+  
+  .page-heading {
+    margin-bottom: 2rem;
+  }
+  
+  .page-heading h1 {
+    font-size: 2rem;
+  }
+  
+  .page-heading p {
+    font-size: 1rem;
+  }
+  
+  .member-image-wrapper {
+    height: 300px;
+  }
+
+  .member-info {
+    padding: 1.5rem;
+  }
+
+  .member-info h3 {
+    font-size: 1.3rem;
+  }
+  
+  .cta-content h2 {
+    font-size: 2rem;
+  }
+  
+  .cta-content p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+  
+  .cta-content .btn-primary {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .member-expertise {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .expertise-tag {
+    width: fit-content;
+  }
+  
+  .page-heading h1 {
+    font-size: 1.8rem;
+  }
+}

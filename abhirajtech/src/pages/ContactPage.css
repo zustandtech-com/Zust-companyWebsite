@@ -1,0 +1,39 @@
+.contact-page .contact-section {
+  padding: 7rem 0 5rem;
+  background: var(--bg-white);
+}
+
+.map-section {
+  padding: 5rem 0;
+  background: var(--bg-light);
+}
+
+.map-container {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.map-container iframe {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .contact-page .contact-section {
+    padding: 5rem 0 3rem;
+  }
+  
+  .map-section {
+    padding: 3rem 0;
+  }
+
+  .map-container iframe {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-container iframe {
+    height: 300px;
+  }
+}

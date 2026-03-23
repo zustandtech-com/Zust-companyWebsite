@@ -1,0 +1,20 @@
+{
+  "short_name": "ZustandTech",
+  "name": "ZustandTech - Software Development Company",
+  "description": "Innovative software solutions for web, mobile, cloud, and AI",
+  "icons": [
+    {
+      "src": "ar.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0b2b5c",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "categories": ["business", "technology", "software"],
+  "lang": "en-US"
+}

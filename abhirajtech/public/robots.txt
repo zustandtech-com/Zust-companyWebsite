@@ -1,0 +1,47 @@
+# robots.txt for ZustandTech
+# Website: https://www.zustandtech.com
+# Last updated: 2024-03-09
+
+# Allow all search engines to crawl
+User-agent: *
+Allow: /
+
+# Disallow private/system directories
+Disallow: /private/
+Disallow: /temp/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /node_modules/
+Disallow: /.*\.json$
+Disallow: /.*\.lock$
+Disallow: /.*\.log$
+
+# Allow specific bots with different rules (optional)
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 5
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 10
+
+User-agent: Slurp  # Yahoo
+Allow: /
+Crawl-delay: 10
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 20
+
+# Sitemap location (critical for SEO)
+Sitemap: https://www.zustandtech.com/sitemap.xml
+
+# Host (helps with canonicalization)
+Host: https://www.zustandtech.com
+
+# Crawl delay (be polite to servers - for all bots)
+Crawl-delay: 10
+
+# Noarchive for specific paths (optional)
+# User-agent: *
+# Noarchive: /temp/
